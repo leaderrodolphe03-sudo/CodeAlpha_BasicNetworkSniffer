@@ -17,7 +17,7 @@ Sniffeur réseau basique en Python (scapy), réalisé dans le cadre du stage en 
 
 ## Installation
 ```bash
-git clone https://github.com/leaderrodolphe03-sudo/CodeAlpha_BasicNetworkSniffer
+git clone https://github.com/leaderrodolphe03-sudo/CodeAlpha_BasicNetworkSniffer.git
 cd CodeAlpha_BasicNetworkSniffer
 pip install -r requirements.txt
 ```
